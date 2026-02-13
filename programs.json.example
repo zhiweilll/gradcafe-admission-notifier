@@ -1,0 +1,24 @@
+{
+  "update_interval_days": 1,
+  "programs": [
+    {
+      "school": "Harvard University",
+      "program": "Population Health Science",
+      "degree": "PhD",
+      "season": "Fall 2026",
+      "notes": "Epidemiology track"
+    },
+    {
+      "school": "Massachusetts Institute of Technology",
+      "program": "IDSS",
+      "degree": "PhD",
+      "season": "Fall 2026"
+    },
+    {
+      "school": "UCLA",
+      "program": "Biostatistics",
+      "degree": "PhD",
+      "season": "Fall 2026"
+    }
+  ]
+}

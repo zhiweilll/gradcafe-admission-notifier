@@ -1,0 +1,31 @@
+# User config (may contain secrets)
+programs.json
+notify_config.json
+
+# Data
+data/
+
+# Logs (folder kept via logs/.gitkeep; ignore log files)
+logs/*
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.env
+.venv/
+venv/
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
